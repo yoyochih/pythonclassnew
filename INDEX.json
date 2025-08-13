@@ -1,0 +1,32 @@
+{
+  "days": [
+    "day01_basics",
+    "day02_structures",
+    "day03_conditionals",
+    "day04_loops",
+    "day05_functions",
+    "day06_imports",
+    "day07_bmi_project",
+    "day08_files_io",
+    "day09_exceptions",
+    "day10_comprehensions",
+    "day11_oop_intro",
+    "day12_lambda_map_filter",
+    "day13_csv_project",
+    "day14_review",
+    "day15_numpy_intro",
+    "day16_pandas_intro",
+    "day17_matplotlib_intro",
+    "day18_requests_json",
+    "day19_beautifulsoup_intro",
+    "day20_stocks_plot_project",
+    "day21_web_data_review",
+    "day22_project_planning",
+    "day23_tkinter_hello",
+    "day24_gui_with_plot",
+    "day25_robust_inputs",
+    "day26_git_basics",
+    "day27_packaging",
+    "day28_release_test"
+  ]
+}
